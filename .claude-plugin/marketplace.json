@@ -1,0 +1,15 @@
+{
+  "name": "claude-skills-personal",
+  "description": "Personal admin skills for Claude Code. REQUIRES the Gmail connector.",
+  "owner": {
+    "name": "royalkitsune"
+  },
+  "plugins": [
+    {
+      "name": "personal",
+      "source": "./plugins/personal",
+      "description": "Personal admin skills for Claude Code. REQUIRES the Gmail connector.",
+      "version": "1.0.0"
+    }
+  ]
+}
