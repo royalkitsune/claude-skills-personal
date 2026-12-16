@@ -30,7 +30,7 @@ claude plugin install personal@claude-skills-personal
 To pin a release (recommended: releases are immutable, so a pinned version can never change under you):
 
 ```
-/plugin marketplace add royalkitsune/claude-skills-personal#v1.0.0
+/plugin marketplace add royalkitsune/claude-skills-personal#v1.0.1
 ```
 
 Then run a skill by name, for example `/personal:subscription-audit`, or just describe the task and Claude will pick it up.
